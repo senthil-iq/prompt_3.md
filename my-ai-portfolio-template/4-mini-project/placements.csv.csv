@@ -1,0 +1,61 @@
+student_id,branch,cgpa,aptitude_score,coding_score,skills,target_role
+S001,IT,7.64,61,53,Teamwork;Networking;Python;Communication;Linux,Cloud Engineer
+S002,MECH,7.46,57,53,C;Microcontrollers,Embedded Engineer
+S003,EEE,5.72,27,28,Teamwork;Communication;Power BI,Data Analyst
+S004,IT,9.1,90,92,HTML;CSS;JavaScript;React;Git,Web Developer
+S005,ECE,9.09,86,91,Embedded C;RTOS;Circuit Design;C;Microcontrollers,Embedded Engineer
+S006,MECH,8.25,74,53,Teamwork;Excel;Statistics;Python;Tableau,Data Analyst
+S007,IT,6.08,40,16,,Web Developer
+S008,CSE,6.47,49,49,JavaScript;CSS;Communication,Web Developer
+S009,ECE,8.24,67,72,Circuit Design;Embedded C;RTOS,Embedded Engineer
+S010,ECE,6.62,50,66,Git;SQL;DSA,Software Developer
+S011,IT,8.52,76,98,MATLAB;Excel;Statistics;Power BI;SQL;Python,Data Analyst
+S012,IT,7.26,64,75,Git;Kotlin;SQL,Software Developer
+S013,CSE,7.26,58,62,Figma;DSA;Python,Software Developer
+S014,ECE,5.3,40,45,Communication;Circuit Design,Embedded Engineer
+S015,ECE,7.03,51,66, python ; SQL ;  excel;statistics ; POWER BI ,Data Analyst
+S016,IT,6.73,27,26,Figma;Kotlin;HTML,Web Developer
+S017,CSE,9.2,82,82,SQL;Java;Git;Python;DSA,Software Developer
+S018,MECH,6.63,56,64,Communication;Microcontrollers;RTOS,Embedded Engineer
+S019,MECH,6.1,50,48,Python;SQL;Tableau,Data Analyst
+S020,CSE,9.28,78,96,Git;HTML;JavaScript;React;CSS,Web Developer
+S021,MECH,6.51,74,52,Microcontrollers;C;Circuit Design,Embedded Engineer
+S022,MECH,8.26,83,76,SQL;Figma;Python;Statistics;Excel;Power BI,Data Analyst
+S023,MECH,6.76,50,26,Figma;Teamwork;Python,Data Analyst
+S024,EEE,6.98,75,70,RTOS;Microcontrollers,Embedded Engineer
+S025,CSE,7.0,52,78,Teamwork;Linux;Python;AWS;Docker,Cloud Engineer
+S026,MECH,7.12,75,58,Figma;Microcontrollers;Teamwork;RTOS;C,Embedded Engineer
+S027,EEE,8.75,74,96,Embedded C;C;RTOS;Circuit Design,Embedded Engineer
+S028,MECH,5.54,34,41,,Embedded Engineer
+S029,MECH,7.61,59,60,C;Circuit Design;Embedded C,Embedded Engineer
+S030,IT,6.04,45,35,CSS,Web Developer
+S031,EEE,7.71,57,73,Statistics;MATLAB;SQL;Excel,Data Analyst
+S032,ECE,7.32,70,66,RTOS;Embedded C,Embedded Engineer
+S033,ECE,7.95,72,64,SQL;Python;Git;Communication,Software Developer
+S034,EEE,8.21,64,67,C;RTOS;Circuit Design,Embedded Engineer
+S035,IT,5.81,49,30,SQL;Git,Software Developer
+S036,MECH,9.26,74,88,Circuit Design;Microcontrollers;C;Embedded C;Figma;Communication;RTOS,Embedded Engineer
+S037,EEE,8.04,74,66,Power BI;Statistics;Python,Data Analyst
+S038,EEE,5.88,33,42,Figma;Tableau,Data Analyst
+S039,EEE,8.13,68,66,Embedded C;RTOS;Circuit Design,Embedded Engineer
+S040,CSE,5.33,33,39,Java,Software Developer
+S041,MECH,9.18,92,76,SQL;Power BI;Statistics;Tableau;Excel,Data Analyst
+S042,CSE,5.23,46,22,Python;Physics,Astronaut
+S043,IT,5.3,44,22,Excel,Data Analyst
+S044,ECE,9.48,91,78,Docker;AWS;Linux;Networking;Communication,Cloud Engineer
+S045,IT,8.03,65,51,HTML;React;JavaScript,Web Developer
+S046,EEE,7.08,57,74,Statistics;Power BI;SQL;Kotlin;Figma,Data Analyst
+S047,CSE,9.03,88,81,CSS;Git;Tableau;HTML;Teamwork;JavaScript;React,Web Developer
+S048,CSE,7.31,50,50,Machine Learning;SQL;Statistics,Data Scientist
+S049,MECH,5.77,48,50,SQL;Tableau;Figma,Data Analyst
+S050,MECH,5.57,48,49,Communication;Microcontrollers,Embedded Engineer
+S051,ECE,8.74,81,75,Circuit Design;RTOS;Embedded C;Microcontrollers,Embedded Engineer
+S052,IT,6.26,29,46,Python,Data Analyst
+S053,CSE,8.8,74,93,Python;sql,data analyst
+S054,CSE,8.65,90,88,Pandas;Python;Kotlin;Machine Learning;Statistics;Figma,Data Scientist
+S055,MECH,8.43,85,89,Power BI;Excel;Python;Statistics;SQL,Data Analyst
+S056,IT,9.59,92,93,DSA;Git;Java;SQL,Software Developer
+S057,ECE,6.49,27,18,MATLAB,Cloud Engineer
+S058,ECE,8.86,91,76,Python;Networking;Docker;AWS;Linux,Cloud Engineer
+S059,EEE,9.57,77,93,Python;SQL;Statistics;Excel;Power BI,Data Analyst
+S060,EEE,7.02,62,74,Statistics;Excel;Teamwork;Power BI;SQL,Data Analyst
